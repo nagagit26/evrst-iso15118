@@ -1,0 +1,3 @@
+[submodule "everest-cmake"]
+	path = everest-cmake
+	url = https://github.com/EVerest/everest-cmake
